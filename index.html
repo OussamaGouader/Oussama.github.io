@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | IT Freelancer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Sticky Glassmorphism Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-nav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <span class="gradient-text">Portfolio</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" data-en="About" data-ar="حول">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio" data-en="Portfolio" data-ar="أعمالي">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" data-en="Contact" data-ar="اتصل بي">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-actions">
+                    <button id="lang-toggle" class="btn btn-outline-light rounded-pill px-4 lang-btn">
+                        عربي / EN
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section d-flex align-items-center">
+        <div class="background-elements">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+        <div class="container text-center position-relative z-1">
+            <h1 class="display-2 fw-bold mb-4">
+                <span data-en="Crafting Digital" data-ar="صياغة حلول">Crafting Digital</span>
+                <span class="gradient-text" data-en="Experiences" data-ar="رقمية">Experiences</span>
+            </h1>
+            <p class="lead mb-5 text-secondary" data-en="Web & App Developer | AI & Data Analyst" data-ar="مطور ويب وتطبيقات | خبير ذكاء اصطناعي وتحليل بيانات">Web & App Developer | AI & Data Analyst</p>
+            <a href="#portfolio" class="btn btn-primary rounded-pill px-5 py-3 custom-btn" data-en="View My Work" data-ar="شاهد أعمالي">View My Work</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0 pe-lg-5">
+                    <h2 class="section-title mb-4" data-en="About Me" data-ar="من أنا">About Me</h2>
+                    <p class="text-secondary lead" data-en="I am a passionate IT freelancer specializing in full-stack web and mobile application development, database architecture, scalable AI solutions, and comprehensive data analysis. With years of experience delivering robust and premium solutions, I turn complex problems into elegant, user-friendly digital products." data-ar="أنا مستقل في مجال تكنولوجيا المعلومات شغوف بتطوير تطبيقات الويب والموبايل، هندسة قواعد البيانات، حلول الذكاء الاصطناعي، وتحليل البيانات. مع سنوات من الخبرة في تقديم حلول متكاملة ومتميزة، أقوم بتحويل المشاكل المعقدة إلى منتجات رقمية أنيقة وسهلة الاستخدام.">I am a passionate IT freelancer specializing in full-stack web and mobile application development, database architecture, scalable AI solutions, and comprehensive data analysis. With years of experience delivering robust and premium solutions, I turn complex problems into elegant, user-friendly digital products.</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="glass-card p-4">
+                        <div class="d-flex justify-content-between mb-3 border-bottom border-secondary pb-3">
+                            <h5 class="m-0" data-en="Experience" data-ar="الخبرة">Experience</h5>
+                            <span class="gradient-text fw-bold">5+ Years</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3 border-bottom border-secondary pb-3">
+                            <h5 class="m-0" data-en="Completed Projects" data-ar="مشاريع مكتملة">Completed Projects</h5>
+                            <span class="gradient-text fw-bold">50+</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3">
+                            <h5 class="m-0" data-en="Happy Clients" data-ar="عملاء سعداء">Happy Clients</h5>
+                            <span class="gradient-text fw-bold">30+</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding bg-darker">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title" data-en="My Expertise" data-ar="خبراتي">My Expertise</h2>
+            </div>
+            <div class="row g-4">
+                <!-- Skill 1 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="skill-card text-center glass-card p-4 h-100">
+                        <i class="bi bi-browser-chrome fs-1 gradient-text mb-3 d-inline-block"></i>
+                        <h4 class="mb-3" data-en="Web Development" data-ar="تطوير الويب">Web Development</h4>
+                        <p class="text-secondary small" data-en="Modern, responsive, and performant web applications using top frameworks." data-ar="تطبيقات ويب حديثة ومتجاوبة وسريعة باستخدام أفضل أطر العمل.">Modern, responsive, and performant web applications using top frameworks.</p>
+                    </div>
+                </div>
+                <!-- Skill 2 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="skill-card text-center glass-card p-4 h-100">
+                        <i class="bi bi-phone fs-1 gradient-text mb-3 d-inline-block"></i>
+                        <h4 class="mb-3" data-en="App Development" data-ar="تطوير التطبيقات">App Development</h4>
+                        <p class="text-secondary small" data-en="Cross-platform mobile applications that provide native-like experiences." data-ar="تطبيقات موبايل تعمل على جميع المنصات بتجربة استخدام ممتازة.">Cross-platform mobile applications that provide native-like experiences.</p>
+                    </div>
+                </div>
+                <!-- Skill 3 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="skill-card text-center glass-card p-4 h-100">
+                        <i class="bi bi-database fs-1 gradient-text mb-3 d-inline-block"></i>
+                        <h4 class="mb-3" data-en="Database Architecture" data-ar="هندسة قواعد البيانات">Database Architecture</h4>
+                        <p class="text-secondary small" data-en="Scalable and secure relational and NoSQL database design and management." data-ar="تصميم وإدارة قواعد بيانات آمنة وقابلة للتوسع.">Scalable and secure relational and NoSQL database design and management.</p>
+                    </div>
+                </div>
+                <!-- Skill 4 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="skill-card text-center glass-card p-4 h-100">
+                        <i class="bi bi-robot fs-1 gradient-text mb-3 d-inline-block"></i>
+                        <h4 class="mb-3" data-en="AI & Machine Learning" data-ar="الذكاء الاصطناعي">AI & Machine Learning</h4>
+                        <p class="text-secondary small" data-en="Intelligent predictive models and AI integration into applications." data-ar="نماذج تنبؤية ذكية ودمج الذكاء الاصطناعي في التطبيقات.">Intelligent predictive models and AI integration into applications.</p>
+                    </div>
+                </div>
+                <!-- Skill 5 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="skill-card text-center glass-card p-4 h-100">
+                        <i class="bi bi-bar-chart-line fs-1 gradient-text mb-3 d-inline-block"></i>
+                        <h4 class="mb-3" data-en="Data Analysis" data-ar="تحليل البيانات">Data Analysis</h4>
+                        <p class="text-secondary small" data-en="Extracting valuable insights from raw data using advanced visualization tools." data-ar="استخراج رؤى قيمة من البيانات باستخدام أدوات تصور متقدمة.">Extracting valuable insights from raw data using advanced visualization tools.</p>
+                    </div>
+                </div>
+                <!-- Skill 6 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="skill-card text-center glass-card p-4 h-100">
+                        <i class="bi bi-code-slash fs-1 gradient-text mb-3 d-inline-block"></i>
+                        <h4 class="mb-3" data-en="API Integration" data-ar="ربط الواجهات البرمجية">API Integration</h4>
+                        <p class="text-secondary small" data-en="Seamless connection of third-party services via RESTful and GraphQL APIs." data-ar="ربط سلس لخدمات الطرف الثالث عبر واجهات برمجة التطبيقات.">Seamless connection of third-party services via RESTful and GraphQL APIs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title" data-en="Featured Projects" data-ar="أبرز المشاريع">Featured Projects</h2>
+                <p class="text-secondary" data-en="A selection of my recent works across different domains." data-ar="مجموعة مختارة من أعمالي الأخيرة في مجالات مختلفة.">A selection of my recent works across different domains.</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <a href="project1.html" class="portfolio-item d-block">
+                        <div class="portfolio-card glass-card overflow-hidden">
+                            <div class="portfolio-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800" alt="Tech Project 1" class="img-fluid w-100">
+                                <div class="portfolio-overlay d-flex align-items-center justify-content-center">
+                                    <span class="btn btn-primary rounded-pill btn-sm" data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                                </div>
+                            </div>
+                            <div class="p-3">
+                                <h5 class="text-white mb-1" data-en="Fintech Dashboard" data-ar="لوحة تحكم مالية">Fintech Dashboard</h5>
+                                <p class="text-secondary small mb-0" data-en="Web / Data" data-ar="ويب / بيانات">Web / Data</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <a href="project2.html" class="portfolio-item d-block">
+                        <div class="portfolio-card glass-card overflow-hidden">
+                            <div class="portfolio-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800" alt="Tech Project 2" class="img-fluid w-100">
+                                <div class="portfolio-overlay d-flex align-items-center justify-content-center">
+                                    <span class="btn btn-primary rounded-pill btn-sm" data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                                </div>
+                            </div>
+                            <div class="p-3">
+                                <h5 class="text-white mb-1" data-en="E-Commerce App" data-ar="تطبيق متجر إلكتروني">E-Commerce App</h5>
+                                <p class="text-secondary small mb-0" data-en="Mobile App" data-ar="تطبيقات موبايل">Mobile App</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <a href="project3.html" class="portfolio-item d-block">
+                        <div class="portfolio-card glass-card overflow-hidden">
+                            <div class="portfolio-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&q=80&w=800" alt="Tech Project 3" class="img-fluid w-100">
+                                <div class="portfolio-overlay d-flex align-items-center justify-content-center">
+                                    <span class="btn btn-primary rounded-pill btn-sm" data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                                </div>
+                            </div>
+                            <div class="p-3">
+                                <h5 class="text-white mb-1" data-en="AI Vision System" data-ar="نظام رؤية ذكي">AI Vision System</h5>
+                                <p class="text-secondary small mb-0" data-en="Machine Learning" data-ar="تعلم الآلة">Machine Learning</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <a href="project4.html" class="portfolio-item d-block">
+                        <div class="portfolio-card glass-card overflow-hidden">
+                            <div class="portfolio-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="Tech Project 4" class="img-fluid w-100">
+                                <div class="portfolio-overlay d-flex align-items-center justify-content-center">
+                                    <span class="btn btn-primary rounded-pill btn-sm" data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                                </div>
+                            </div>
+                            <div class="p-3">
+                                <h5 class="text-white mb-1" data-en="Analytics Engine" data-ar="محرك تتبع وتحليل">Analytics Engine</h5>
+                                <p class="text-secondary small mb-0" data-en="Data Analysis" data-ar="تحليل البيانات">Data Analysis</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <a href="project5.html" class="portfolio-item d-block">
+                        <div class="portfolio-card glass-card overflow-hidden">
+                            <div class="portfolio-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1593642532842-98d0fd5ebc1a?auto=format&fit=crop&q=80&w=800" alt="Tech Project 5" class="img-fluid w-100">
+                                <div class="portfolio-overlay d-flex align-items-center justify-content-center">
+                                    <span class="btn btn-primary rounded-pill btn-sm" data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                                </div>
+                            </div>
+                            <div class="p-3">
+                                <h5 class="text-white mb-1" data-en="SaaS Platform" data-ar="منصة سحابية">SaaS Platform</h5>
+                                <p class="text-secondary small mb-0" data-en="Web Dev" data-ar="تطوير ويب">Web Dev</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <a href="project6.html" class="portfolio-item d-block">
+                        <div class="portfolio-card glass-card overflow-hidden">
+                            <div class="portfolio-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1618761714954-0b8cd0026356?auto=format&fit=crop&q=80&w=800" alt="Tech Project 6" class="img-fluid w-100">
+                                <div class="portfolio-overlay d-flex align-items-center justify-content-center">
+                                    <span class="btn btn-primary rounded-pill btn-sm" data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                                </div>
+                            </div>
+                            <div class="p-3">
+                                <h5 class="text-white mb-1" data-en="Healthcare DB" data-ar="قاعدة بيانات طبية">Healthcare DB</h5>
+                                <p class="text-secondary small mb-0" data-en="Databases" data-ar="قواعد البيانات">Databases</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <a href="project7.html" class="portfolio-item d-block">
+                        <div class="portfolio-card glass-card overflow-hidden">
+                            <div class="portfolio-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1542626991-cbc4e32524cc?auto=format&fit=crop&q=80&w=800" alt="Tech Project 7" class="img-fluid w-100">
+                                <div class="portfolio-overlay d-flex align-items-center justify-content-center">
+                                    <span class="btn btn-primary rounded-pill btn-sm" data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                                </div>
+                            </div>
+                            <div class="p-3">
+                                <h5 class="text-white mb-1" data-en="NLP Chatbot" data-ar="مساعد محادثة ذكي">NLP Chatbot</h5>
+                                <p class="text-secondary small mb-0" data-en="AI / ML" data-ar="ذكاء اصطناعي">AI / ML</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <a href="project8.html" class="portfolio-item d-block">
+                        <div class="portfolio-card glass-card overflow-hidden">
+                            <div class="portfolio-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&q=80&w=800" alt="Tech Project 8" class="img-fluid w-100">
+                                <div class="portfolio-overlay d-flex align-items-center justify-content-center">
+                                    <span class="btn btn-primary rounded-pill btn-sm" data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                                </div>
+                            </div>
+                            <div class="p-3">
+                                <h5 class="text-white mb-1" data-en="Fitness App" data-ar="تطبيق لياقة بدنية">Fitness App</h5>
+                                <p class="text-secondary small mb-0" data-en="Mobile App" data-ar="تطبيقات موبايل">Mobile App</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect Section -->
+    <section id="contact" class="section-padding bg-darker">
+        <div class="container text-center">
+            <h2 class="section-title mb-3" data-en="Let's Connect" data-ar="لنتواصل">Let's Connect</h2>
+            <p class="lead text-secondary mb-5" data-en="Ready to start your next project? Reach out to me via any of the platforms below." data-ar="هل أنت مستعد لبدء مشروعك القادم؟ تواصل معي عبر أي من المنصات التالية.">Ready to start your next project? Reach out to me via any of the platforms below.</p>
+            
+            <div class="social-links-wrapper d-flex justify-content-center flex-wrap gap-4">
+                <a href="tel:+96877247490" class="social-btn glass-card d-flex align-items-center justify-content-center" data-bs-toggle="tooltip" title="Phone">
+                    <i class="bi bi-telephone fs-2"></i>
+                </a>
+                <a href="https://wa.me/+96877247490" target="_blank" class="social-btn glass-card d-flex align-items-center justify-content-center" data-bs-toggle="tooltip" title="WhatsApp">
+                    <i class="bi bi-whatsapp fs-2"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/oussama-gouader-0a5b33b3/" target="_blank" class="social-btn glass-card d-flex align-items-center justify-content-center" data-bs-toggle="tooltip" title="LinkedIn">
+                    <i class="bi bi-linkedin fs-2"></i>
+                </a>
+                <a href="https://github.com/OussamaGouader/Oussama.github.io" target="_blank" class="social-btn glass-card d-flex align-items-center justify-content-center" data-bs-toggle="tooltip" title="GitHub">
+                    <i class="bi bi-github fs-2"></i>
+                </a>
+                <a href="https://www.instagram.com/it_it_om?igsh=MXhmMzVjb21uYThtYQ==" target="_blank" class="social-btn glass-card d-flex align-items-center justify-content-center" data-bs-toggle="tooltip" title="Instagram">
+                    <i class="bi bi-instagram fs-2"></i>
+                </a>
+            </div>
+            
+            <div class="mt-5 pt-5 border-top border-secondary">
+                <p class="text-muted small mb-0" data-en="© 2026 IT Freelancer Portfolio. All rights reserved." data-ar="© 2026 محفظة مستقل تكنولوجيا المعلومات. جميع الحقوق محفوظة.">© 2026 IT Freelancer Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

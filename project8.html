@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness App | Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-nav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="gradient-text">Portfolio</span>
+            </a>
+            <div class="ms-auto d-flex align-items-center gap-3">
+                <a href="index.html" class="back-btn me-3">
+                    <i class="bi bi-arrow-left"></i> <span data-en="Back Home" data-ar="العودة للرئيسية">Back
+                        Home</span>
+                </a>
+                <button id="lang-toggle" class="btn btn-outline-light rounded-pill px-3 lang-btn btn-sm">
+                    عربي / EN
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Hero Section -->
+    <section class="section-padding mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h1 class="display-4 fw-bold gradient-text mb-3" data-en="Fitness App" data-ar="تطبيق لياقة بدنية">
+                        Fitness App</h1>
+                    <p class="lead text-secondary"
+                        data-en="A cross-platform mobile tracker focused on gamification and community engagement."
+                        data-ar="متتبع لياقة بدنية للهواتف متعدد المنصات يركز على اللعب والمشاركة المجتمعية.">A
+                        cross-platform mobile tracker focused on gamification and community engagement.</p>
+                </div>
+            </div>
+
+            <div class="row mb-5">
+                <div class="col-12">
+                    <div class="glass-card overflow-hidden p-2">
+                        <img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&q=80&w=1200"
+                            alt="Fitness tracker application on phone" class="img-fluid rounded w-100 object-fit-cover"
+                            style="height: 50vh;">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-lg-8">
+                    <h3 class="mb-4" data-en="Project Overview" data-ar="نظرة عامة على المشروع">Project Overview</h3>
+                    <p class="text-secondary"
+                        data-en="By leveraging device sensors and geofencing, this fitness app perfectly maps user runs while engaging them with social leaderboards. The UI/UX was highly acclaimed, combining dark mode aesthetics with bright, motivating action colors to keep users invested in their personal health journeys."
+                        data-ar="من خلال الاستفادة من مستشعرات الجهاز والسياج الجغرافي، يقوم تطبيق اللياقة البدنية بتسجيل جولات المستخدمين بشكل مثالي أثناء إشراكهم في لوحات المتصدرين الاجتماعية. حظيت واجهة/تجربة المستخدم بإشادة كبيرة، حيث جمعت بين جماليات الوضع المظلم وألوان العمل الزاهية لإبقاء المستخدمين مهتمين.">
+                        By leveraging device sensors and geofencing, this fitness app perfectly maps user runs while
+                        engaging them with social leaderboards. The UI/UX was highly acclaimed, combining dark mode
+                        aesthetics with bright, motivating action colors to keep users invested in their personal health
+                        journeys.</p>
+                </div>
+                <div class="col-lg-4 mt-4 mt-lg-0">
+                    <div class="glass-card p-4">
+                        <h4 class="mb-4 gradient-text" data-en="Technologies Used" data-ar="التقنيات المستخدمة">
+                            Technologies Used</h4>
+                        <ul class="list-unstyled text-secondary">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> Flutter / Dart
+                            </li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> Google Maps API
+                            </li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> Firebase
+                                Authentication</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> Node.js Backend
+                            </li>
+                            <li><i class="bi bi-check-circle-fill text-primary me-2"></i> SQLite (Local Caching)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
